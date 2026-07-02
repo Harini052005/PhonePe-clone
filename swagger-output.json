@@ -1,0 +1,29 @@
+{
+    "swagger": "2.0.0",
+    "info": {       
+        "title": "PhonePe Clone API",
+        "version": "1.0.0",
+        "description": "API documentation for the PhonePe Clone application."
+    },
+    "servers": [
+        {
+            "url": "http://localhost:3000/api",
+            "description": "Local development server"
+        }
+    ],
+    "paths": {
+        "/": {
+            "get": {
+                "summary": "HEALTH CHECK endpoint"
+                },
+                "responses": {
+                    "200": {
+                        "description": "User registered successfully"
+                    },
+                    "500": {
+                        "description": "Bad request"
+                    }
+                }
+            }
+        }
+}
