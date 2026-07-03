@@ -1,0 +1,15 @@
+{
+  "workspace": {
+    "id": "ee20db5e-cfb4-4399-8e46-b99693c68717"
+  },
+  "entities": {
+    "environments": [],
+    "flows": [],
+    "globals": [],
+    "mocks": [],
+    "specs": [
+      "..\\swagger-output.json"
+    ],
+    "collections": []
+  }
+}

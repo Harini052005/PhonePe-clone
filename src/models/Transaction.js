@@ -21,7 +21,7 @@ const transactionSchema = new mongoose.Schema({
     }, 
     types: {
         type: String,
-        enum: ['TRANSFER', 'ADD_MONEY', 'BILL_PAYMENT', 'WITHDRAWAL'],
+        enum: ['TRANSFER', 'ADD_MONEY_WALLET', 'BILL_PAYMENT', 'WITHDRAWAL'],
         required: true
     },
     status: {
