@@ -26,6 +26,7 @@ const port = process.env.PORT || 3000;
 app.use('/api-docs', swaggerUi.serve, swaggerUi.setup(swaggerDocument));
 
 app.use('/api/auth', authRoutes);
+app.use('/api/transactions', require('./src/routes/transactionRoutes'));
 
 app.get('/', (req, res) => {
     res.send('PhonePe backend is running');
